@@ -1,0 +1,17 @@
+{
+  "name": "crm-webhook-receiver",
+  "version": "1.0.0",
+  "description": "Express server to receive WooCommerce webhooks and sync to Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test-webhook": "node test-webhook.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.3",
+    "@woocommerce/woocommerce-rest-api": "^1.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
